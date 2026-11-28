@@ -1,0 +1,6 @@
+# Dependencias solo para regenerar el dataset (scripts/build_dataset.py).
+# No son necesarias para ejecutar el sistema RAG.
+-r requirements.txt
+
+beautifulsoup4>=4.12
+markdownify>=0.13

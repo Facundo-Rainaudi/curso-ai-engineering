@@ -1,0 +1,1391 @@
+{
+  "dataset": "Documentación oficial de FastAPI en español",
+  "license": "MIT",
+  "homepage": "https://fastapi.tiangolo.com/es/",
+  "documents": [
+    {
+      "doc_id": "tutorial/primeros-pasos/primeros-pasos.md",
+      "title": "Primeros Pasos",
+      "category": "tutorial",
+      "page": "primeros-pasos",
+      "page_title": "Primeros Pasos",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/first-steps/"
+    },
+    {
+      "doc_id": "tutorial/primeros-pasos/recapitulacion-paso-a-paso.md",
+      "title": "Recapitulación, paso a paso",
+      "category": "tutorial",
+      "page": "primeros-pasos",
+      "page_title": "Primeros Pasos",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/first-steps/"
+    },
+    {
+      "doc_id": "tutorial/primeros-pasos/recapitulacion.md",
+      "title": "Recapitulación",
+      "category": "tutorial",
+      "page": "primeros-pasos",
+      "page_title": "Primeros Pasos",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/first-steps/"
+    },
+    {
+      "doc_id": "tutorial/parametros-de-path/parametros-de-path.md",
+      "title": "Parámetros de Path",
+      "category": "tutorial",
+      "page": "parametros-de-path",
+      "page_title": "Parámetros de Path",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/path-params/"
+    },
+    {
+      "doc_id": "tutorial/parametros-de-path/parametros-de-path-con-tipos.md",
+      "title": "Parámetros de path con tipos",
+      "category": "tutorial",
+      "page": "parametros-de-path",
+      "page_title": "Parámetros de Path",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/path-params/"
+    },
+    {
+      "doc_id": "tutorial/parametros-de-path/conversion-de-datos.md",
+      "title": "Conversión de datos",
+      "category": "tutorial",
+      "page": "parametros-de-path",
+      "page_title": "Parámetros de Path",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/path-params/"
+    },
+    {
+      "doc_id": "tutorial/parametros-de-path/validacion-de-datos.md",
+      "title": "Validación de datos",
+      "category": "tutorial",
+      "page": "parametros-de-path",
+      "page_title": "Parámetros de Path",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/path-params/"
+    },
+    {
+      "doc_id": "tutorial/parametros-de-path/documentacion.md",
+      "title": "Documentación",
+      "category": "tutorial",
+      "page": "parametros-de-path",
+      "page_title": "Parámetros de Path",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/path-params/"
+    },
+    {
+      "doc_id": "tutorial/parametros-de-path/beneficios-basados-en-estandares-documentacion-alternativa.md",
+      "title": "Beneficios basados en estándares, documentación alternativa",
+      "category": "tutorial",
+      "page": "parametros-de-path",
+      "page_title": "Parámetros de Path",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/path-params/"
+    },
+    {
+      "doc_id": "tutorial/parametros-de-path/pydantic.md",
+      "title": "Pydantic",
+      "category": "tutorial",
+      "page": "parametros-de-path",
+      "page_title": "Parámetros de Path",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/path-params/"
+    },
+    {
+      "doc_id": "tutorial/parametros-de-path/el-orden-importa.md",
+      "title": "El orden importa",
+      "category": "tutorial",
+      "page": "parametros-de-path",
+      "page_title": "Parámetros de Path",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/path-params/"
+    },
+    {
+      "doc_id": "tutorial/parametros-de-path/valores-predefinidos.md",
+      "title": "Valores predefinidos",
+      "category": "tutorial",
+      "page": "parametros-de-path",
+      "page_title": "Parámetros de Path",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/path-params/"
+    },
+    {
+      "doc_id": "tutorial/parametros-de-path/parametros-de-path-conteniendo-paths.md",
+      "title": "Parámetros de path conteniendo paths",
+      "category": "tutorial",
+      "page": "parametros-de-path",
+      "page_title": "Parámetros de Path",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/path-params/"
+    },
+    {
+      "doc_id": "tutorial/parametros-de-path/resumen.md",
+      "title": "Resumen",
+      "category": "tutorial",
+      "page": "parametros-de-path",
+      "page_title": "Parámetros de Path",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/path-params/"
+    },
+    {
+      "doc_id": "tutorial/parametros-de-query/parametros-de-query.md",
+      "title": "Parámetros de Query",
+      "category": "tutorial",
+      "page": "parametros-de-query",
+      "page_title": "Parámetros de Query",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/query-params/"
+    },
+    {
+      "doc_id": "tutorial/parametros-de-query/valores-por-defecto.md",
+      "title": "Valores por defecto",
+      "category": "tutorial",
+      "page": "parametros-de-query",
+      "page_title": "Parámetros de Query",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/query-params/"
+    },
+    {
+      "doc_id": "tutorial/parametros-de-query/parametros-opcionales.md",
+      "title": "Parámetros opcionales",
+      "category": "tutorial",
+      "page": "parametros-de-query",
+      "page_title": "Parámetros de Query",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/query-params/"
+    },
+    {
+      "doc_id": "tutorial/parametros-de-query/conversion-de-tipos-en-parametros-de-query.md",
+      "title": "Conversión de tipos en parámetros de query",
+      "category": "tutorial",
+      "page": "parametros-de-query",
+      "page_title": "Parámetros de Query",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/query-params/"
+    },
+    {
+      "doc_id": "tutorial/parametros-de-query/multiples-parametros-de-path-y-de-query.md",
+      "title": "Múltiples parámetros de path y de query",
+      "category": "tutorial",
+      "page": "parametros-de-query",
+      "page_title": "Parámetros de Query",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/query-params/"
+    },
+    {
+      "doc_id": "tutorial/parametros-de-query/parametros-de-query-requeridos.md",
+      "title": "Parámetros de query requeridos",
+      "category": "tutorial",
+      "page": "parametros-de-query",
+      "page_title": "Parámetros de Query",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/query-params/"
+    },
+    {
+      "doc_id": "tutorial/cuerpo-de-la-peticion/request-body.md",
+      "title": "Request Body",
+      "category": "tutorial",
+      "page": "cuerpo-de-la-peticion",
+      "page_title": "Request Body",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/body/"
+    },
+    {
+      "doc_id": "tutorial/cuerpo-de-la-peticion/importar-basemodel-de-pydantic.md",
+      "title": "Importar BaseModel de Pydantic",
+      "category": "tutorial",
+      "page": "cuerpo-de-la-peticion",
+      "page_title": "Request Body",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/body/"
+    },
+    {
+      "doc_id": "tutorial/cuerpo-de-la-peticion/crea-tu-modelo-de-datos.md",
+      "title": "Crea tu modelo de datos",
+      "category": "tutorial",
+      "page": "cuerpo-de-la-peticion",
+      "page_title": "Request Body",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/body/"
+    },
+    {
+      "doc_id": "tutorial/cuerpo-de-la-peticion/declaralo-como-un-parametro.md",
+      "title": "Decláralo como un parámetro",
+      "category": "tutorial",
+      "page": "cuerpo-de-la-peticion",
+      "page_title": "Request Body",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/body/"
+    },
+    {
+      "doc_id": "tutorial/cuerpo-de-la-peticion/resultados.md",
+      "title": "Resultados",
+      "category": "tutorial",
+      "page": "cuerpo-de-la-peticion",
+      "page_title": "Request Body",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/body/"
+    },
+    {
+      "doc_id": "tutorial/cuerpo-de-la-peticion/documentacion-automatica.md",
+      "title": "Documentación automática",
+      "category": "tutorial",
+      "page": "cuerpo-de-la-peticion",
+      "page_title": "Request Body",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/body/"
+    },
+    {
+      "doc_id": "tutorial/cuerpo-de-la-peticion/soporte-del-editor.md",
+      "title": "Soporte del editor",
+      "category": "tutorial",
+      "page": "cuerpo-de-la-peticion",
+      "page_title": "Request Body",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/body/"
+    },
+    {
+      "doc_id": "tutorial/cuerpo-de-la-peticion/usa-el-modelo.md",
+      "title": "Usa el modelo",
+      "category": "tutorial",
+      "page": "cuerpo-de-la-peticion",
+      "page_title": "Request Body",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/body/"
+    },
+    {
+      "doc_id": "tutorial/cuerpo-de-la-peticion/request-body-parametros-de-path.md",
+      "title": "Request body + parámetros de path",
+      "category": "tutorial",
+      "page": "cuerpo-de-la-peticion",
+      "page_title": "Request Body",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/body/"
+    },
+    {
+      "doc_id": "tutorial/cuerpo-de-la-peticion/request-body-path-parametros-de-query.md",
+      "title": "Request body + path + parámetros de query",
+      "category": "tutorial",
+      "page": "cuerpo-de-la-peticion",
+      "page_title": "Request Body",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/body/"
+    },
+    {
+      "doc_id": "tutorial/cuerpo-de-la-peticion/sin-pydantic.md",
+      "title": "Sin Pydantic",
+      "category": "tutorial",
+      "page": "cuerpo-de-la-peticion",
+      "page_title": "Request Body",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/body/"
+    },
+    {
+      "doc_id": "tutorial/modelos-anidados/cuerpo-modelos-anidados.md",
+      "title": "Cuerpo - Modelos Anidados",
+      "category": "tutorial",
+      "page": "modelos-anidados",
+      "page_title": "Cuerpo - Modelos Anidados",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/body-nested-models/"
+    },
+    {
+      "doc_id": "tutorial/modelos-anidados/campos-de-lista.md",
+      "title": "Campos de lista",
+      "category": "tutorial",
+      "page": "modelos-anidados",
+      "page_title": "Cuerpo - Modelos Anidados",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/body-nested-models/"
+    },
+    {
+      "doc_id": "tutorial/modelos-anidados/campos-de-lista-con-parametro-de-tipo.md",
+      "title": "Campos de lista con parámetro de tipo",
+      "category": "tutorial",
+      "page": "modelos-anidados",
+      "page_title": "Cuerpo - Modelos Anidados",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/body-nested-models/"
+    },
+    {
+      "doc_id": "tutorial/modelos-anidados/tipos-de-conjunto.md",
+      "title": "Tipos de conjunto",
+      "category": "tutorial",
+      "page": "modelos-anidados",
+      "page_title": "Cuerpo - Modelos Anidados",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/body-nested-models/"
+    },
+    {
+      "doc_id": "tutorial/modelos-anidados/modelos-anidados.md",
+      "title": "Modelos Anidados",
+      "category": "tutorial",
+      "page": "modelos-anidados",
+      "page_title": "Cuerpo - Modelos Anidados",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/body-nested-models/"
+    },
+    {
+      "doc_id": "tutorial/modelos-anidados/tipos-especiales-y-validacion.md",
+      "title": "Tipos especiales y validación",
+      "category": "tutorial",
+      "page": "modelos-anidados",
+      "page_title": "Cuerpo - Modelos Anidados",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/body-nested-models/"
+    },
+    {
+      "doc_id": "tutorial/modelos-anidados/atributos-con-listas-de-submodelos.md",
+      "title": "Atributos con listas de submodelos",
+      "category": "tutorial",
+      "page": "modelos-anidados",
+      "page_title": "Cuerpo - Modelos Anidados",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/body-nested-models/"
+    },
+    {
+      "doc_id": "tutorial/modelos-anidados/modelos-anidados-profundamente.md",
+      "title": "Modelos anidados profundamente",
+      "category": "tutorial",
+      "page": "modelos-anidados",
+      "page_title": "Cuerpo - Modelos Anidados",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/body-nested-models/"
+    },
+    {
+      "doc_id": "tutorial/modelos-anidados/cuerpos-de-listas-puras.md",
+      "title": "Cuerpos de listas puras",
+      "category": "tutorial",
+      "page": "modelos-anidados",
+      "page_title": "Cuerpo - Modelos Anidados",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/body-nested-models/"
+    },
+    {
+      "doc_id": "tutorial/modelos-anidados/soporte-de-editor-en-todas-partes.md",
+      "title": "Soporte de editor en todas partes",
+      "category": "tutorial",
+      "page": "modelos-anidados",
+      "page_title": "Cuerpo - Modelos Anidados",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/body-nested-models/"
+    },
+    {
+      "doc_id": "tutorial/modelos-anidados/cuerpos-de-dict-s-arbitrarios.md",
+      "title": "Cuerpos de dict s arbitrarios",
+      "category": "tutorial",
+      "page": "modelos-anidados",
+      "page_title": "Cuerpo - Modelos Anidados",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/body-nested-models/"
+    },
+    {
+      "doc_id": "tutorial/modelos-anidados/resumen.md",
+      "title": "Resumen",
+      "category": "tutorial",
+      "page": "modelos-anidados",
+      "page_title": "Cuerpo - Modelos Anidados",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/body-nested-models/"
+    },
+    {
+      "doc_id": "tutorial/archivos/archivos-de-request.md",
+      "title": "Archivos de Request",
+      "category": "tutorial",
+      "page": "archivos",
+      "page_title": "Archivos de Request",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/request-files/"
+    },
+    {
+      "doc_id": "tutorial/archivos/importa-file.md",
+      "title": "Importa File",
+      "category": "tutorial",
+      "page": "archivos",
+      "page_title": "Archivos de Request",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/request-files/"
+    },
+    {
+      "doc_id": "tutorial/archivos/define-parametros-file.md",
+      "title": "Define Parámetros File",
+      "category": "tutorial",
+      "page": "archivos",
+      "page_title": "Archivos de Request",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/request-files/"
+    },
+    {
+      "doc_id": "tutorial/archivos/parametros-de-archivo-con-uploadfile.md",
+      "title": "Parámetros de Archivo con UploadFile",
+      "category": "tutorial",
+      "page": "archivos",
+      "page_title": "Archivos de Request",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/request-files/"
+    },
+    {
+      "doc_id": "tutorial/archivos/que-es-form-data.md",
+      "title": "Qué es \"Form Data\"",
+      "category": "tutorial",
+      "page": "archivos",
+      "page_title": "Archivos de Request",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/request-files/"
+    },
+    {
+      "doc_id": "tutorial/archivos/subida-de-archivos-opcional.md",
+      "title": "Subida de Archivos Opcional",
+      "category": "tutorial",
+      "page": "archivos",
+      "page_title": "Archivos de Request",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/request-files/"
+    },
+    {
+      "doc_id": "tutorial/archivos/uploadfile-con-metadatos-adicionales.md",
+      "title": "UploadFile con Metadatos Adicionales",
+      "category": "tutorial",
+      "page": "archivos",
+      "page_title": "Archivos de Request",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/request-files/"
+    },
+    {
+      "doc_id": "tutorial/archivos/subidas-de-multiples-archivos.md",
+      "title": "Subidas de Múltiples Archivos",
+      "category": "tutorial",
+      "page": "archivos",
+      "page_title": "Archivos de Request",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/request-files/"
+    },
+    {
+      "doc_id": "tutorial/archivos/recapitulacion.md",
+      "title": "Recapitulación",
+      "category": "tutorial",
+      "page": "archivos",
+      "page_title": "Archivos de Request",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/request-files/"
+    },
+    {
+      "doc_id": "tutorial/formularios/form-data.md",
+      "title": "Form Data",
+      "category": "tutorial",
+      "page": "formularios",
+      "page_title": "Form Data",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/request-forms/"
+    },
+    {
+      "doc_id": "tutorial/formularios/importa-form.md",
+      "title": "Importa Form",
+      "category": "tutorial",
+      "page": "formularios",
+      "page_title": "Form Data",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/request-forms/"
+    },
+    {
+      "doc_id": "tutorial/formularios/define-parametros-de-form.md",
+      "title": "Define parámetros de Form",
+      "category": "tutorial",
+      "page": "formularios",
+      "page_title": "Form Data",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/request-forms/"
+    },
+    {
+      "doc_id": "tutorial/formularios/campos-de-formulario-booleanos.md",
+      "title": "Campos de formulario booleanos",
+      "category": "tutorial",
+      "page": "formularios",
+      "page_title": "Form Data",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/request-forms/"
+    },
+    {
+      "doc_id": "tutorial/formularios/sobre-campos-de-formulario.md",
+      "title": "Sobre \"Campos de formulario\"",
+      "category": "tutorial",
+      "page": "formularios",
+      "page_title": "Form Data",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/request-forms/"
+    },
+    {
+      "doc_id": "tutorial/formularios/recapitulacion.md",
+      "title": "Recapitulación",
+      "category": "tutorial",
+      "page": "formularios",
+      "page_title": "Form Data",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/request-forms/"
+    },
+    {
+      "doc_id": "tutorial/manejo-de-errores/manejo-de-errores.md",
+      "title": "Manejo de Errores",
+      "category": "tutorial",
+      "page": "manejo-de-errores",
+      "page_title": "Manejo de Errores",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/handling-errors/"
+    },
+    {
+      "doc_id": "tutorial/manejo-de-errores/usa-httpexception.md",
+      "title": "Usa HTTPException",
+      "category": "tutorial",
+      "page": "manejo-de-errores",
+      "page_title": "Manejo de Errores",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/handling-errors/"
+    },
+    {
+      "doc_id": "tutorial/manejo-de-errores/agrega-headers-personalizados.md",
+      "title": "Agrega headers personalizados",
+      "category": "tutorial",
+      "page": "manejo-de-errores",
+      "page_title": "Manejo de Errores",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/handling-errors/"
+    },
+    {
+      "doc_id": "tutorial/manejo-de-errores/instalar-manejadores-de-excepciones-personalizados.md",
+      "title": "Instalar manejadores de excepciones personalizados",
+      "category": "tutorial",
+      "page": "manejo-de-errores",
+      "page_title": "Manejo de Errores",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/handling-errors/"
+    },
+    {
+      "doc_id": "tutorial/manejo-de-errores/sobrescribir-los-manejadores-de-excepciones-por-defecto.md",
+      "title": "Sobrescribir los manejadores de excepciones por defecto",
+      "category": "tutorial",
+      "page": "manejo-de-errores",
+      "page_title": "Manejo de Errores",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/handling-errors/"
+    },
+    {
+      "doc_id": "tutorial/tareas-en-segundo-plano/tareas-en-segundo-plano.md",
+      "title": "Tareas en Segundo Plano",
+      "category": "tutorial",
+      "page": "tareas-en-segundo-plano",
+      "page_title": "Tareas en Segundo Plano",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/background-tasks/"
+    },
+    {
+      "doc_id": "tutorial/tareas-en-segundo-plano/usando-backgroundtasks.md",
+      "title": "Usando BackgroundTasks",
+      "category": "tutorial",
+      "page": "tareas-en-segundo-plano",
+      "page_title": "Tareas en Segundo Plano",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/background-tasks/"
+    },
+    {
+      "doc_id": "tutorial/tareas-en-segundo-plano/crea-una-funcion-de-tarea.md",
+      "title": "Crea una función de tarea",
+      "category": "tutorial",
+      "page": "tareas-en-segundo-plano",
+      "page_title": "Tareas en Segundo Plano",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/background-tasks/"
+    },
+    {
+      "doc_id": "tutorial/tareas-en-segundo-plano/agrega-la-tarea-en-segundo-plano.md",
+      "title": "Agrega la tarea en segundo plano",
+      "category": "tutorial",
+      "page": "tareas-en-segundo-plano",
+      "page_title": "Tareas en Segundo Plano",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/background-tasks/"
+    },
+    {
+      "doc_id": "tutorial/tareas-en-segundo-plano/inyeccion-de-dependencias.md",
+      "title": "Inyección de Dependencias",
+      "category": "tutorial",
+      "page": "tareas-en-segundo-plano",
+      "page_title": "Tareas en Segundo Plano",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/background-tasks/"
+    },
+    {
+      "doc_id": "tutorial/tareas-en-segundo-plano/detalles-tecnicos.md",
+      "title": "Detalles Técnicos",
+      "category": "tutorial",
+      "page": "tareas-en-segundo-plano",
+      "page_title": "Tareas en Segundo Plano",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/background-tasks/"
+    },
+    {
+      "doc_id": "tutorial/tareas-en-segundo-plano/advertencia.md",
+      "title": "Advertencia",
+      "category": "tutorial",
+      "page": "tareas-en-segundo-plano",
+      "page_title": "Tareas en Segundo Plano",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/background-tasks/"
+    },
+    {
+      "doc_id": "tutorial/tareas-en-segundo-plano/resumen.md",
+      "title": "Resumen",
+      "category": "tutorial",
+      "page": "tareas-en-segundo-plano",
+      "page_title": "Tareas en Segundo Plano",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/background-tasks/"
+    },
+    {
+      "doc_id": "tutorial/aplicaciones-grandes/aplicaciones-mas-grandes-multiples-archivos.md",
+      "title": "Aplicaciones más grandes - Múltiples archivos",
+      "category": "tutorial",
+      "page": "aplicaciones-grandes",
+      "page_title": "Aplicaciones más grandes - Múltiples archivos",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/bigger-applications/"
+    },
+    {
+      "doc_id": "tutorial/aplicaciones-grandes/un-ejemplo-de-estructura-de-archivos.md",
+      "title": "Un ejemplo de estructura de archivos",
+      "category": "tutorial",
+      "page": "aplicaciones-grandes",
+      "page_title": "Aplicaciones más grandes - Múltiples archivos",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/bigger-applications/"
+    },
+    {
+      "doc_id": "tutorial/aplicaciones-grandes/apirouter.md",
+      "title": "APIRouter",
+      "category": "tutorial",
+      "page": "aplicaciones-grandes",
+      "page_title": "Aplicaciones más grandes - Múltiples archivos",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/bigger-applications/"
+    },
+    {
+      "doc_id": "tutorial/aplicaciones-grandes/dependencias.md",
+      "title": "Dependencias",
+      "category": "tutorial",
+      "page": "aplicaciones-grandes",
+      "page_title": "Aplicaciones más grandes - Múltiples archivos",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/bigger-applications/"
+    },
+    {
+      "doc_id": "tutorial/aplicaciones-grandes/otro-modulo-con-apirouter.md",
+      "title": "Otro módulo con APIRouter",
+      "category": "tutorial",
+      "page": "aplicaciones-grandes",
+      "page_title": "Aplicaciones más grandes - Múltiples archivos",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/bigger-applications/"
+    },
+    {
+      "doc_id": "tutorial/aplicaciones-grandes/el-fastapi-principal.md",
+      "title": "El FastAPI principal",
+      "category": "tutorial",
+      "page": "aplicaciones-grandes",
+      "page_title": "Aplicaciones más grandes - Múltiples archivos",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/bigger-applications/"
+    },
+    {
+      "doc_id": "tutorial/aplicaciones-grandes/configura-el-entrypoint-en-pyproject-toml.md",
+      "title": "Configura el entrypoint en pyproject.toml",
+      "category": "tutorial",
+      "page": "aplicaciones-grandes",
+      "page_title": "Aplicaciones más grandes - Múltiples archivos",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/bigger-applications/"
+    },
+    {
+      "doc_id": "tutorial/aplicaciones-grandes/revisa-la-documentacion-automatica-de-la-api.md",
+      "title": "Revisa la documentación automática de la API",
+      "category": "tutorial",
+      "page": "aplicaciones-grandes",
+      "page_title": "Aplicaciones más grandes - Múltiples archivos",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/bigger-applications/"
+    },
+    {
+      "doc_id": "tutorial/aplicaciones-grandes/incluye-el-mismo-router-multiples-veces-con-diferentes-prefix.md",
+      "title": "Incluye el mismo router múltiples veces con diferentes prefix",
+      "category": "tutorial",
+      "page": "aplicaciones-grandes",
+      "page_title": "Aplicaciones más grandes - Múltiples archivos",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/bigger-applications/"
+    },
+    {
+      "doc_id": "tutorial/aplicaciones-grandes/incluye-un-apirouter-en-otro.md",
+      "title": "Incluye un APIRouter en otro",
+      "category": "tutorial",
+      "page": "aplicaciones-grandes",
+      "page_title": "Aplicaciones más grandes - Múltiples archivos",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/bigger-applications/"
+    },
+    {
+      "doc_id": "tutorial/pruebas/pruebas.md",
+      "title": "Pruebas",
+      "category": "tutorial",
+      "page": "pruebas",
+      "page_title": "Pruebas",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/testing/"
+    },
+    {
+      "doc_id": "tutorial/pruebas/usando-testclient.md",
+      "title": "Usando TestClient",
+      "category": "tutorial",
+      "page": "pruebas",
+      "page_title": "Pruebas",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/testing/"
+    },
+    {
+      "doc_id": "tutorial/pruebas/separando-pruebas.md",
+      "title": "Separando pruebas",
+      "category": "tutorial",
+      "page": "pruebas",
+      "page_title": "Pruebas",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/testing/"
+    },
+    {
+      "doc_id": "tutorial/pruebas/pruebas-ejemplo-extendido.md",
+      "title": "Pruebas: ejemplo extendido",
+      "category": "tutorial",
+      "page": "pruebas",
+      "page_title": "Pruebas",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/testing/"
+    },
+    {
+      "doc_id": "tutorial/pruebas/ejecutalo.md",
+      "title": "Ejecútalo",
+      "category": "tutorial",
+      "page": "pruebas",
+      "page_title": "Pruebas",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/testing/"
+    },
+    {
+      "doc_id": "dependencias/dependencias/dependencias.md",
+      "title": "Dependencias",
+      "category": "dependencias",
+      "page": "dependencias",
+      "page_title": "Dependencias",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/dependencies/"
+    },
+    {
+      "doc_id": "dependencias/dependencias/que-es-la-inyeccion-de-dependencias.md",
+      "title": "Qué es la \"Inyección de Dependencias\"",
+      "category": "dependencias",
+      "page": "dependencias",
+      "page_title": "Dependencias",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/dependencies/"
+    },
+    {
+      "doc_id": "dependencias/dependencias/primeros-pasos.md",
+      "title": "Primeros Pasos",
+      "category": "dependencias",
+      "page": "dependencias",
+      "page_title": "Dependencias",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/dependencies/"
+    },
+    {
+      "doc_id": "dependencias/dependencias/compartir-dependencias-annotated.md",
+      "title": "Compartir dependencias Annotated",
+      "category": "dependencias",
+      "page": "dependencias",
+      "page_title": "Dependencias",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/dependencies/"
+    },
+    {
+      "doc_id": "dependencias/dependencias/usar-async-o-no-usar-async.md",
+      "title": "Usar async o no usar async",
+      "category": "dependencias",
+      "page": "dependencias",
+      "page_title": "Dependencias",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/dependencies/"
+    },
+    {
+      "doc_id": "dependencias/dependencias/integracion-con-openapi.md",
+      "title": "Integración con OpenAPI",
+      "category": "dependencias",
+      "page": "dependencias",
+      "page_title": "Dependencias",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/dependencies/"
+    },
+    {
+      "doc_id": "dependencias/dependencias/uso-simple.md",
+      "title": "Uso simple",
+      "category": "dependencias",
+      "page": "dependencias",
+      "page_title": "Dependencias",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/dependencies/"
+    },
+    {
+      "doc_id": "dependencias/dependencias/plug-ins-de-fastapi.md",
+      "title": "Plug-ins de FastAPI",
+      "category": "dependencias",
+      "page": "dependencias",
+      "page_title": "Dependencias",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/dependencies/"
+    },
+    {
+      "doc_id": "dependencias/dependencias/compatibilidad-de-fastapi.md",
+      "title": "Compatibilidad de FastAPI",
+      "category": "dependencias",
+      "page": "dependencias",
+      "page_title": "Dependencias",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/dependencies/"
+    },
+    {
+      "doc_id": "dependencias/dependencias/simple-y-poderoso.md",
+      "title": "Simple y Poderoso",
+      "category": "dependencias",
+      "page": "dependencias",
+      "page_title": "Dependencias",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/dependencies/"
+    },
+    {
+      "doc_id": "dependencias/dependencias/integrado-con-openapi.md",
+      "title": "Integrado con OpenAPI",
+      "category": "dependencias",
+      "page": "dependencias",
+      "page_title": "Dependencias",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/dependencies/"
+    },
+    {
+      "doc_id": "dependencias/clases-como-dependencias/clases-como-dependencias.md",
+      "title": "Clases como dependencias",
+      "category": "dependencias",
+      "page": "clases-como-dependencias",
+      "page_title": "Clases como dependencias",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/dependencies/classes-as-dependencies/"
+    },
+    {
+      "doc_id": "dependencias/clases-como-dependencias/un-dict-del-ejemplo-anterior.md",
+      "title": "Un dict del ejemplo anterior",
+      "category": "dependencias",
+      "page": "clases-como-dependencias",
+      "page_title": "Clases como dependencias",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/dependencies/classes-as-dependencies/"
+    },
+    {
+      "doc_id": "dependencias/clases-como-dependencias/que-hace-a-una-dependencia.md",
+      "title": "Qué hace a una dependencia",
+      "category": "dependencias",
+      "page": "clases-como-dependencias",
+      "page_title": "Clases como dependencias",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/dependencies/classes-as-dependencies/"
+    },
+    {
+      "doc_id": "dependencias/clases-como-dependencias/clases-como-dependencias-3.md",
+      "title": "Clases como dependencias",
+      "category": "dependencias",
+      "page": "clases-como-dependencias",
+      "page_title": "Clases como dependencias",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/dependencies/classes-as-dependencies/"
+    },
+    {
+      "doc_id": "dependencias/clases-como-dependencias/usalo.md",
+      "title": "Úsalo",
+      "category": "dependencias",
+      "page": "clases-como-dependencias",
+      "page_title": "Clases como dependencias",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/dependencies/classes-as-dependencies/"
+    },
+    {
+      "doc_id": "dependencias/clases-como-dependencias/anotacion-de-tipos-vs-depends.md",
+      "title": "Anotación de tipos vs Depends",
+      "category": "dependencias",
+      "page": "clases-como-dependencias",
+      "page_title": "Clases como dependencias",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/dependencies/classes-as-dependencies/"
+    },
+    {
+      "doc_id": "dependencias/clases-como-dependencias/atajo.md",
+      "title": "Atajo",
+      "category": "dependencias",
+      "page": "clases-como-dependencias",
+      "page_title": "Clases como dependencias",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/dependencies/classes-as-dependencies/"
+    },
+    {
+      "doc_id": "dependencias/sub-dependencias/sub-dependencias.md",
+      "title": "Sub-dependencias",
+      "category": "dependencias",
+      "page": "sub-dependencias",
+      "page_title": "Sub-dependencias",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/dependencies/sub-dependencies/"
+    },
+    {
+      "doc_id": "dependencias/sub-dependencias/primera-dependencia-dependable.md",
+      "title": "Primera dependencia \"dependable\"",
+      "category": "dependencias",
+      "page": "sub-dependencias",
+      "page_title": "Sub-dependencias",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/dependencies/sub-dependencies/"
+    },
+    {
+      "doc_id": "dependencias/sub-dependencias/segunda-dependencia-dependable-y-dependant.md",
+      "title": "Segunda dependencia, \"dependable\" y \"dependant\"",
+      "category": "dependencias",
+      "page": "sub-dependencias",
+      "page_title": "Sub-dependencias",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/dependencies/sub-dependencies/"
+    },
+    {
+      "doc_id": "dependencias/sub-dependencias/usa-la-dependencia.md",
+      "title": "Usa la dependencia",
+      "category": "dependencias",
+      "page": "sub-dependencias",
+      "page_title": "Sub-dependencias",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/dependencies/sub-dependencies/"
+    },
+    {
+      "doc_id": "dependencias/sub-dependencias/usando-la-misma-dependencia-multiples-veces.md",
+      "title": "Usando la misma dependencia múltiples veces",
+      "category": "dependencias",
+      "page": "sub-dependencias",
+      "page_title": "Sub-dependencias",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/dependencies/sub-dependencies/"
+    },
+    {
+      "doc_id": "dependencias/sub-dependencias/resumen.md",
+      "title": "Resumen",
+      "category": "dependencias",
+      "page": "sub-dependencias",
+      "page_title": "Sub-dependencias",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/dependencies/sub-dependencies/"
+    },
+    {
+      "doc_id": "seguridad/primeros-pasos/seguridad-primeros-pasos.md",
+      "title": "Seguridad - Primeros pasos",
+      "category": "seguridad",
+      "page": "primeros-pasos",
+      "page_title": "Seguridad - Primeros pasos",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/first-steps/"
+    },
+    {
+      "doc_id": "seguridad/primeros-pasos/como-se-ve.md",
+      "title": "Cómo se ve",
+      "category": "seguridad",
+      "page": "primeros-pasos",
+      "page_title": "Seguridad - Primeros pasos",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/first-steps/"
+    },
+    {
+      "doc_id": "seguridad/primeros-pasos/crea-main-py.md",
+      "title": "Crea main.py",
+      "category": "seguridad",
+      "page": "primeros-pasos",
+      "page_title": "Seguridad - Primeros pasos",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/first-steps/"
+    },
+    {
+      "doc_id": "seguridad/primeros-pasos/ejecutalo.md",
+      "title": "Ejecútalo",
+      "category": "seguridad",
+      "page": "primeros-pasos",
+      "page_title": "Seguridad - Primeros pasos",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/first-steps/"
+    },
+    {
+      "doc_id": "seguridad/primeros-pasos/revisa.md",
+      "title": "Revisa",
+      "category": "seguridad",
+      "page": "primeros-pasos",
+      "page_title": "Seguridad - Primeros pasos",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/first-steps/"
+    },
+    {
+      "doc_id": "seguridad/primeros-pasos/el-flujo-password.md",
+      "title": "El flujo password",
+      "category": "seguridad",
+      "page": "primeros-pasos",
+      "page_title": "Seguridad - Primeros pasos",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/first-steps/"
+    },
+    {
+      "doc_id": "seguridad/primeros-pasos/oauth2passwordbearer-de-fastapi.md",
+      "title": "OAuth2PasswordBearer de FastAPI",
+      "category": "seguridad",
+      "page": "primeros-pasos",
+      "page_title": "Seguridad - Primeros pasos",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/first-steps/"
+    },
+    {
+      "doc_id": "seguridad/primeros-pasos/lo-que-hace.md",
+      "title": "Lo que hace",
+      "category": "seguridad",
+      "page": "primeros-pasos",
+      "page_title": "Seguridad - Primeros pasos",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/first-steps/"
+    },
+    {
+      "doc_id": "seguridad/primeros-pasos/resumen.md",
+      "title": "Resumen",
+      "category": "seguridad",
+      "page": "primeros-pasos",
+      "page_title": "Seguridad - Primeros pasos",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/first-steps/"
+    },
+    {
+      "doc_id": "seguridad/usuario-actual/obtener-usuario-actual.md",
+      "title": "Obtener Usuario Actual",
+      "category": "seguridad",
+      "page": "usuario-actual",
+      "page_title": "Obtener Usuario Actual",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/get-current-user/"
+    },
+    {
+      "doc_id": "seguridad/usuario-actual/crear-un-modelo-de-usuario.md",
+      "title": "Crear un modelo de usuario",
+      "category": "seguridad",
+      "page": "usuario-actual",
+      "page_title": "Obtener Usuario Actual",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/get-current-user/"
+    },
+    {
+      "doc_id": "seguridad/usuario-actual/crear-una-dependencia-get-current-user.md",
+      "title": "Crear una dependencia get_current_user",
+      "category": "seguridad",
+      "page": "usuario-actual",
+      "page_title": "Obtener Usuario Actual",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/get-current-user/"
+    },
+    {
+      "doc_id": "seguridad/usuario-actual/obtener-el-usuario.md",
+      "title": "Obtener el usuario",
+      "category": "seguridad",
+      "page": "usuario-actual",
+      "page_title": "Obtener Usuario Actual",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/get-current-user/"
+    },
+    {
+      "doc_id": "seguridad/usuario-actual/inyectar-al-usuario-actual.md",
+      "title": "Inyectar al usuario actual",
+      "category": "seguridad",
+      "page": "usuario-actual",
+      "page_title": "Obtener Usuario Actual",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/get-current-user/"
+    },
+    {
+      "doc_id": "seguridad/usuario-actual/otros-modelos.md",
+      "title": "Otros modelos",
+      "category": "seguridad",
+      "page": "usuario-actual",
+      "page_title": "Obtener Usuario Actual",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/get-current-user/"
+    },
+    {
+      "doc_id": "seguridad/usuario-actual/tamano-del-codigo.md",
+      "title": "Tamaño del código",
+      "category": "seguridad",
+      "page": "usuario-actual",
+      "page_title": "Obtener Usuario Actual",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/get-current-user/"
+    },
+    {
+      "doc_id": "seguridad/usuario-actual/resumen.md",
+      "title": "Resumen",
+      "category": "seguridad",
+      "page": "usuario-actual",
+      "page_title": "Obtener Usuario Actual",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/get-current-user/"
+    },
+    {
+      "doc_id": "seguridad/oauth2-simple/simple-oauth2-con-password-y-bearer.md",
+      "title": "Simple OAuth2 con Password y Bearer",
+      "category": "seguridad",
+      "page": "oauth2-simple",
+      "page_title": "Simple OAuth2 con Password y Bearer",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/simple-oauth2/"
+    },
+    {
+      "doc_id": "seguridad/oauth2-simple/obten-el-username-y-password.md",
+      "title": "Obtén el username y password",
+      "category": "seguridad",
+      "page": "oauth2-simple",
+      "page_title": "Simple OAuth2 con Password y Bearer",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/simple-oauth2/"
+    },
+    {
+      "doc_id": "seguridad/oauth2-simple/codigo-para-obtener-el-username-y-password.md",
+      "title": "Código para obtener el username y password",
+      "category": "seguridad",
+      "page": "oauth2-simple",
+      "page_title": "Simple OAuth2 con Password y Bearer",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/simple-oauth2/"
+    },
+    {
+      "doc_id": "seguridad/oauth2-simple/devuelve-el-token.md",
+      "title": "Devuelve el token",
+      "category": "seguridad",
+      "page": "oauth2-simple",
+      "page_title": "Simple OAuth2 con Password y Bearer",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/simple-oauth2/"
+    },
+    {
+      "doc_id": "seguridad/oauth2-simple/actualiza-las-dependencias.md",
+      "title": "Actualiza las dependencias",
+      "category": "seguridad",
+      "page": "oauth2-simple",
+      "page_title": "Simple OAuth2 con Password y Bearer",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/simple-oauth2/"
+    },
+    {
+      "doc_id": "seguridad/oauth2-simple/velo-en-accion.md",
+      "title": "Vélo en acción",
+      "category": "seguridad",
+      "page": "oauth2-simple",
+      "page_title": "Simple OAuth2 con Password y Bearer",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/simple-oauth2/"
+    },
+    {
+      "doc_id": "seguridad/oauth2-simple/recapitulacion.md",
+      "title": "Recapitulación",
+      "category": "seguridad",
+      "page": "oauth2-simple",
+      "page_title": "Simple OAuth2 con Password y Bearer",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/simple-oauth2/"
+    },
+    {
+      "doc_id": "seguridad/oauth2-jwt/oauth2-con-password-y-hashing-bearer-con-tokens-jwt.md",
+      "title": "OAuth2 con Password (y hashing), Bearer con tokens JWT",
+      "category": "seguridad",
+      "page": "oauth2-jwt",
+      "page_title": "OAuth2 con Password (y hashing), Bearer con tokens JWT",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/oauth2-jwt/"
+    },
+    {
+      "doc_id": "seguridad/oauth2-jwt/acerca-de-jwt.md",
+      "title": "Acerca de JWT",
+      "category": "seguridad",
+      "page": "oauth2-jwt",
+      "page_title": "OAuth2 con Password (y hashing), Bearer con tokens JWT",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/oauth2-jwt/"
+    },
+    {
+      "doc_id": "seguridad/oauth2-jwt/instalar-pyjwt.md",
+      "title": "Instalar PyJWT",
+      "category": "seguridad",
+      "page": "oauth2-jwt",
+      "page_title": "OAuth2 con Password (y hashing), Bearer con tokens JWT",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/oauth2-jwt/"
+    },
+    {
+      "doc_id": "seguridad/oauth2-jwt/hashing-de-contrasenas.md",
+      "title": "Hashing de contraseñas",
+      "category": "seguridad",
+      "page": "oauth2-jwt",
+      "page_title": "OAuth2 con Password (y hashing), Bearer con tokens JWT",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/oauth2-jwt/"
+    },
+    {
+      "doc_id": "seguridad/oauth2-jwt/instalar-pwdlib.md",
+      "title": "Instalar pwdlib",
+      "category": "seguridad",
+      "page": "oauth2-jwt",
+      "page_title": "OAuth2 con Password (y hashing), Bearer con tokens JWT",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/oauth2-jwt/"
+    },
+    {
+      "doc_id": "seguridad/oauth2-jwt/hash-y-verificacion-de-contrasenas.md",
+      "title": "Hash y verificación de contraseñas",
+      "category": "seguridad",
+      "page": "oauth2-jwt",
+      "page_title": "OAuth2 con Password (y hashing), Bearer con tokens JWT",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/oauth2-jwt/"
+    },
+    {
+      "doc_id": "seguridad/oauth2-jwt/manejo-de-tokens-jwt.md",
+      "title": "Manejo de tokens JWT",
+      "category": "seguridad",
+      "page": "oauth2-jwt",
+      "page_title": "OAuth2 con Password (y hashing), Bearer con tokens JWT",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/oauth2-jwt/"
+    },
+    {
+      "doc_id": "seguridad/oauth2-jwt/actualizar-las-dependencias.md",
+      "title": "Actualizar las dependencias",
+      "category": "seguridad",
+      "page": "oauth2-jwt",
+      "page_title": "OAuth2 con Password (y hashing), Bearer con tokens JWT",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/oauth2-jwt/"
+    },
+    {
+      "doc_id": "seguridad/oauth2-jwt/actualizar-la-path-operation-token.md",
+      "title": "Actualizar la path operation /token",
+      "category": "seguridad",
+      "page": "oauth2-jwt",
+      "page_title": "OAuth2 con Password (y hashing), Bearer con tokens JWT",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/oauth2-jwt/"
+    },
+    {
+      "doc_id": "seguridad/oauth2-jwt/revisa.md",
+      "title": "Revisa",
+      "category": "seguridad",
+      "page": "oauth2-jwt",
+      "page_title": "OAuth2 con Password (y hashing), Bearer con tokens JWT",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/oauth2-jwt/"
+    },
+    {
+      "doc_id": "seguridad/oauth2-jwt/uso-avanzado-con-scopes.md",
+      "title": "Uso avanzado con scopes",
+      "category": "seguridad",
+      "page": "oauth2-jwt",
+      "page_title": "OAuth2 con Password (y hashing), Bearer con tokens JWT",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/oauth2-jwt/"
+    },
+    {
+      "doc_id": "seguridad/oauth2-jwt/resumen.md",
+      "title": "Resumen",
+      "category": "seguridad",
+      "page": "oauth2-jwt",
+      "page_title": "OAuth2 con Password (y hashing), Bearer con tokens JWT",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/security/oauth2-jwt/"
+    },
+    {
+      "doc_id": "bases-de-datos/bases-de-datos-sql/bases-de-datos-sql-relacionales.md",
+      "title": "Bases de Datos SQL (Relacionales)",
+      "category": "bases-de-datos",
+      "page": "bases-de-datos-sql",
+      "page_title": "Bases de Datos SQL (Relacionales)",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/sql-databases/"
+    },
+    {
+      "doc_id": "bases-de-datos/bases-de-datos-sql/instalar-sqlmodel.md",
+      "title": "Instalar SQLModel",
+      "category": "bases-de-datos",
+      "page": "bases-de-datos-sql",
+      "page_title": "Bases de Datos SQL (Relacionales)",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/sql-databases/"
+    },
+    {
+      "doc_id": "bases-de-datos/bases-de-datos-sql/crear-la-app-con-un-solo-modelo.md",
+      "title": "Crear la App con un Solo Modelo",
+      "category": "bases-de-datos",
+      "page": "bases-de-datos-sql",
+      "page_title": "Bases de Datos SQL (Relacionales)",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/sql-databases/"
+    },
+    {
+      "doc_id": "bases-de-datos/bases-de-datos-sql/actualizar-la-app-con-multiples-modelos.md",
+      "title": "Actualizar la App con Múltiples Modelos",
+      "category": "bases-de-datos",
+      "page": "bases-de-datos-sql",
+      "page_title": "Bases de Datos SQL (Relacionales)",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/sql-databases/"
+    },
+    {
+      "doc_id": "bases-de-datos/bases-de-datos-sql/resumen.md",
+      "title": "Resumen",
+      "category": "bases-de-datos",
+      "page": "bases-de-datos-sql",
+      "page_title": "Bases de Datos SQL (Relacionales)",
+      "source_url": "https://fastapi.tiangolo.com/es/tutorial/sql-databases/"
+    },
+    {
+      "doc_id": "avanzado/websockets/instala-websockets.md",
+      "title": "Instala websockets",
+      "category": "avanzado",
+      "page": "websockets",
+      "page_title": "WebSockets",
+      "source_url": "https://fastapi.tiangolo.com/es/advanced/websockets/"
+    },
+    {
+      "doc_id": "avanzado/websockets/cliente-websockets.md",
+      "title": "Cliente WebSockets",
+      "category": "avanzado",
+      "page": "websockets",
+      "page_title": "WebSockets",
+      "source_url": "https://fastapi.tiangolo.com/es/advanced/websockets/"
+    },
+    {
+      "doc_id": "avanzado/websockets/crea-un-websocket.md",
+      "title": "Crea un websocket",
+      "category": "avanzado",
+      "page": "websockets",
+      "page_title": "WebSockets",
+      "source_url": "https://fastapi.tiangolo.com/es/advanced/websockets/"
+    },
+    {
+      "doc_id": "avanzado/websockets/espera-mensajes-y-envia-mensajes.md",
+      "title": "Espera mensajes y envía mensajes",
+      "category": "avanzado",
+      "page": "websockets",
+      "page_title": "WebSockets",
+      "source_url": "https://fastapi.tiangolo.com/es/advanced/websockets/"
+    },
+    {
+      "doc_id": "avanzado/websockets/pruebalo.md",
+      "title": "Pruébalo",
+      "category": "avanzado",
+      "page": "websockets",
+      "page_title": "WebSockets",
+      "source_url": "https://fastapi.tiangolo.com/es/advanced/websockets/"
+    },
+    {
+      "doc_id": "avanzado/websockets/usando-depends-y-otros.md",
+      "title": "Usando Depends y otros",
+      "category": "avanzado",
+      "page": "websockets",
+      "page_title": "WebSockets",
+      "source_url": "https://fastapi.tiangolo.com/es/advanced/websockets/"
+    },
+    {
+      "doc_id": "avanzado/websockets/manejar-desconexiones-y-multiples-clientes.md",
+      "title": "Manejar desconexiones y múltiples clientes",
+      "category": "avanzado",
+      "page": "websockets",
+      "page_title": "WebSockets",
+      "source_url": "https://fastapi.tiangolo.com/es/advanced/websockets/"
+    },
+    {
+      "doc_id": "avanzado/websockets/mas-informacion.md",
+      "title": "Más información",
+      "category": "avanzado",
+      "page": "websockets",
+      "page_title": "WebSockets",
+      "source_url": "https://fastapi.tiangolo.com/es/advanced/websockets/"
+    },
+    {
+      "doc_id": "avanzado/middleware/middleware-avanzado.md",
+      "title": "Middleware Avanzado",
+      "category": "avanzado",
+      "page": "middleware",
+      "page_title": "Middleware Avanzado",
+      "source_url": "https://fastapi.tiangolo.com/es/advanced/middleware/"
+    },
+    {
+      "doc_id": "avanzado/middleware/agregando-middlewares-asgi.md",
+      "title": "Agregando middlewares ASGI",
+      "category": "avanzado",
+      "page": "middleware",
+      "page_title": "Middleware Avanzado",
+      "source_url": "https://fastapi.tiangolo.com/es/advanced/middleware/"
+    },
+    {
+      "doc_id": "avanzado/middleware/middlewares-integrados.md",
+      "title": "Middlewares integrados",
+      "category": "avanzado",
+      "page": "middleware",
+      "page_title": "Middleware Avanzado",
+      "source_url": "https://fastapi.tiangolo.com/es/advanced/middleware/"
+    },
+    {
+      "doc_id": "avanzado/middleware/httpsredirectmiddleware.md",
+      "title": "HTTPSRedirectMiddleware",
+      "category": "avanzado",
+      "page": "middleware",
+      "page_title": "Middleware Avanzado",
+      "source_url": "https://fastapi.tiangolo.com/es/advanced/middleware/"
+    },
+    {
+      "doc_id": "avanzado/middleware/trustedhostmiddleware.md",
+      "title": "TrustedHostMiddleware",
+      "category": "avanzado",
+      "page": "middleware",
+      "page_title": "Middleware Avanzado",
+      "source_url": "https://fastapi.tiangolo.com/es/advanced/middleware/"
+    },
+    {
+      "doc_id": "avanzado/middleware/gzipmiddleware.md",
+      "title": "GZipMiddleware",
+      "category": "avanzado",
+      "page": "middleware",
+      "page_title": "Middleware Avanzado",
+      "source_url": "https://fastapi.tiangolo.com/es/advanced/middleware/"
+    },
+    {
+      "doc_id": "avanzado/middleware/otros-middlewares.md",
+      "title": "Otros middlewares",
+      "category": "avanzado",
+      "page": "middleware",
+      "page_title": "Middleware Avanzado",
+      "source_url": "https://fastapi.tiangolo.com/es/advanced/middleware/"
+    },
+    {
+      "doc_id": "avanzado/respuestas-personalizadas/response-personalizado-html-stream-archivo-otros.md",
+      "title": "Response Personalizado - HTML, Stream, Archivo, otros",
+      "category": "avanzado",
+      "page": "respuestas-personalizadas",
+      "page_title": "Response Personalizado - HTML, Stream, Archivo, otros",
+      "source_url": "https://fastapi.tiangolo.com/es/advanced/custom-response/"
+    },
+    {
+      "doc_id": "avanzado/respuestas-personalizadas/responses-json.md",
+      "title": "Responses JSON",
+      "category": "avanzado",
+      "page": "respuestas-personalizadas",
+      "page_title": "Response Personalizado - HTML, Stream, Archivo, otros",
+      "source_url": "https://fastapi.tiangolo.com/es/advanced/custom-response/"
+    },
+    {
+      "doc_id": "avanzado/respuestas-personalizadas/response-html.md",
+      "title": "Response HTML",
+      "category": "avanzado",
+      "page": "respuestas-personalizadas",
+      "page_title": "Response Personalizado - HTML, Stream, Archivo, otros",
+      "source_url": "https://fastapi.tiangolo.com/es/advanced/custom-response/"
+    },
+    {
+      "doc_id": "avanzado/respuestas-personalizadas/responses-disponibles.md",
+      "title": "Responses disponibles",
+      "category": "avanzado",
+      "page": "respuestas-personalizadas",
+      "page_title": "Response Personalizado - HTML, Stream, Archivo, otros",
+      "source_url": "https://fastapi.tiangolo.com/es/advanced/custom-response/"
+    },
+    {
+      "doc_id": "avanzado/respuestas-personalizadas/clase-de-response-personalizada.md",
+      "title": "Clase de response personalizada",
+      "category": "avanzado",
+      "page": "respuestas-personalizadas",
+      "page_title": "Response Personalizado - HTML, Stream, Archivo, otros",
+      "source_url": "https://fastapi.tiangolo.com/es/advanced/custom-response/"
+    },
+    {
+      "doc_id": "avanzado/respuestas-personalizadas/clase-de-response-por-defecto.md",
+      "title": "Clase de response por defecto",
+      "category": "avanzado",
+      "page": "respuestas-personalizadas",
+      "page_title": "Response Personalizado - HTML, Stream, Archivo, otros",
+      "source_url": "https://fastapi.tiangolo.com/es/advanced/custom-response/"
+    },
+    {
+      "doc_id": "avanzado/respuestas-personalizadas/documentacion-adicional.md",
+      "title": "Documentación adicional",
+      "category": "avanzado",
+      "page": "respuestas-personalizadas",
+      "page_title": "Response Personalizado - HTML, Stream, Archivo, otros",
+      "source_url": "https://fastapi.tiangolo.com/es/advanced/custom-response/"
+    }
+  ]
+}

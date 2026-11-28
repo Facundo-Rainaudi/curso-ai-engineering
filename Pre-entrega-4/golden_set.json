@@ -1,0 +1,47 @@
+[
+  {
+    "id": "q1",
+    "pregunta": "¿Cómo se valida que un parámetro de path sea un número entero?",
+    "documento_id_esperado": "tutorial/parametros-de-path/validacion-de-datos.md",
+    "documentos_relevantes": [
+      "tutorial/parametros-de-path/validacion-de-datos.md"
+    ],
+    "respuesta_esperada": "Declarando el parámetro con el tipo int (por ejemplo, item_id: int); FastAPI valida y convierte automáticamente, y devuelve un error HTTP 422 si el valor no es un entero."
+  },
+  {
+    "id": "q2",
+    "pregunta": "¿Cómo se define un modelo Pydantic para el cuerpo de una petición POST?",
+    "documento_id_esperado": "tutorial/cuerpo-de-la-peticion/crea-tu-modelo-de-datos.md",
+    "documentos_relevantes": [
+      "tutorial/cuerpo-de-la-peticion/crea-tu-modelo-de-datos.md"
+    ],
+    "respuesta_esperada": "Creando una clase que hereda de pydantic.BaseModel y declarando sus atributos con tipos estándar de Python; luego se usa como tipo del parámetro de la path operation."
+  },
+  {
+    "id": "q3",
+    "pregunta": "¿Cómo se declara una función como dependencia usando Depends?",
+    "documento_id_esperado": "dependencias/dependencias/primeros-pasos.md",
+    "documentos_relevantes": [
+      "dependencias/dependencias/primeros-pasos.md"
+    ],
+    "respuesta_esperada": "Se importa Depends de fastapi y se declara el parámetro con Annotated[dict, Depends(common_parameters)] o con el valor por defecto Depends(common_parameters)."
+  },
+  {
+    "id": "q4",
+    "pregunta": "¿Cómo se crea y valida un token JWT para OAuth2 en FastAPI?",
+    "documento_id_esperado": "seguridad/oauth2-jwt/manejo-de-tokens-jwt.md",
+    "documentos_relevantes": [
+      "seguridad/oauth2-jwt/manejo-de-tokens-jwt.md"
+    ],
+    "respuesta_esperada": "Definiendo SECRET_KEY y ALGORITHM, creando un token con jwt.encode y validándolo con jwt.decode dentro de una dependencia que obtiene el usuario actual."
+  },
+  {
+    "id": "q5",
+    "pregunta": "¿Cómo se crea una sesión de base de datos y se inyecta como dependencia con SQLModel?",
+    "documento_id_esperado": "bases-de-datos/bases-de-datos-sql/crear-la-app-con-un-solo-modelo.md",
+    "documentos_relevantes": [
+      "bases-de-datos/bases-de-datos-sql/crear-la-app-con-un-solo-modelo.md"
+    ],
+    "respuesta_esperada": "Creando un engine con create_engine, una función get_session que usa Session(engine) con yield, y una dependencia Annotated[Session, Depends(get_session)] usada en las path operations."
+  }
+]

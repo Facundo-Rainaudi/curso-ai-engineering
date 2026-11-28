@@ -1,0 +1,17 @@
+# Entorno virtual
+.venv/
+
+# Secretos (nunca se versiona el .env real)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Reportes generados
+evaluation_report.json
+
+# macOS
+.DS_Store

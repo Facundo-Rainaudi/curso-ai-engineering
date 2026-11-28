@@ -14,6 +14,30 @@ Implementación de un administrador asíncrono de modelos de lenguaje, con integ
 
 [Ver proyecto y documentación](./Pre-entrega-1/README.md)
 
+### Pre-entrega 2 — Pipeline de extracción de entidades técnicas
+
+Extracción estructurada de entidades y relaciones a partir de documentos técnicos, con validación de esquemas y registro de reintentos.
+
+**Tecnologías:** Python, LLMs, Pydantic, asyncio.
+
+[Ver proyecto y documentación](./Pre-entrega-2/)
+
+### Pre-entrega 3 — Sistema RAG local con LangChain y ChromaDB
+
+Sistema de recuperación semántica local con chunking, embeddings, respuestas fundamentadas y validación de fuentes.
+
+**Tecnologías:** Python, LangChain, ChromaDB, OpenAI, Pydantic.
+
+[Ver proyecto y documentación](./Pre-entrega-3/README.md)
+
+### Pre-entrega 4 — Sistema RAG escalable en la nube con Pinecone
+
+Pipeline de ingesta en Pinecone Serverless sobre documentación de FastAPI en español, recuperador híbrido (BM25 + semántico) y evaluación con Recall@5 y Precision@5.
+
+**Tecnologías:** Python, LangChain, Pinecone, BM25, OpenAI.
+
+[Ver proyecto y documentación](./Pre-entrega-4/README.md)
+
 ## Estructura del repositorio
 
 ```text
@@ -23,6 +47,16 @@ curso-ai-engineering/
 │   ├── src/
 │   ├── test/
 │   ├── main.py
+│   └── README.md
+├── Pre-entrega-2/
+├── Pre-entrega-3/
+├── Pre-entrega-4/
+│   ├── src/
+│   ├── data/
+│   ├── tests/
+│   ├── setup_index.py
+│   ├── ingest.py
+│   ├── evaluate.py
 │   └── README.md
 │
 └── README.md

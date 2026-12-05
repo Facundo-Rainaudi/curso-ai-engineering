@@ -1,0 +1,444 @@
+{
+  "modelo": "gpt-4o-mini",
+  "recursion_limit": 10,
+  "turnos": [
+    {
+      "thread_id": "sesion-demo",
+      "pregunta": "¿Cuántos pedidos tuvo el cliente 102, cuál fue el total y qué productos compró?",
+      "respuesta": "El cliente 102 tuvo 3 pedidos, con un total de 14,500.00. Los productos comprados fueron: 1 Teclado mecánico (4,500.00), 2 Mouse inalámbrico (6,400.00) y 1 Monitor de 24 pulgadas (3,600.00).",
+      "pasos": [
+        {
+          "tipo": "humano",
+          "contenido": "¿Cuántos pedidos tuvo el cliente 102, cuál fue el total y qué productos compró?",
+          "herramienta": null,
+          "argumentos": null,
+          "resultado": null
+        },
+        {
+          "tipo": "pensamiento",
+          "contenido": "",
+          "herramienta": "buscar_pedidos",
+          "argumentos": {
+            "cliente_id": 102
+          },
+          "resultado": null
+        },
+        {
+          "tipo": "herramienta",
+          "contenido": "",
+          "herramienta": "buscar_pedidos",
+          "argumentos": null,
+          "resultado": "{\"cliente_id\": 102, \"pedidos\": 3, \"total\": 14500.0}"
+        },
+        {
+          "tipo": "pensamiento",
+          "contenido": "",
+          "herramienta": "buscar_pedidos",
+          "argumentos": {
+            "cliente_id": 102,
+            "incluir_detalle": true
+          },
+          "resultado": null
+        },
+        {
+          "tipo": "herramienta",
+          "contenido": "",
+          "herramienta": "buscar_pedidos",
+          "argumentos": null,
+          "resultado": "{\"cliente_id\": 102, \"pedidos\": 3, \"total\": 14500.0, \"detalle\": [{\"id\": \"P-1001\", \"producto_id\": 7, \"cantidad\": 1, \"monto\": 4500.0, \"fecha\": \"2024-05-02\"}, {\"id\": \"P-1002\", \"producto_id\": 8, \"cantidad\": 2, \"monto\": 6400.0, \"fecha\": \"2024-05-14\"}, {\"id\": \"P-1003\", \"producto_id\": 9, \"cantidad\": 1, \"monto\": 3600.0, \"fecha\": \"2024-06-01\"}]}"
+        },
+        {
+          "tipo": "pensamiento",
+          "contenido": "",
+          "herramienta": "obtener_producto",
+          "argumentos": {
+            "producto_id": 7
+          },
+          "resultado": null
+        },
+        {
+          "tipo": "pensamiento",
+          "contenido": "",
+          "herramienta": "obtener_producto",
+          "argumentos": {
+            "producto_id": 8
+          },
+          "resultado": null
+        },
+        {
+          "tipo": "pensamiento",
+          "contenido": "",
+          "herramienta": "obtener_producto",
+          "argumentos": {
+            "producto_id": 9
+          },
+          "resultado": null
+        },
+        {
+          "tipo": "herramienta",
+          "contenido": "",
+          "herramienta": "obtener_producto",
+          "argumentos": null,
+          "resultado": "{\"producto_id\": 7, \"nombre\": \"Teclado mecánico\", \"categoria\": \"periféricos\", \"precio\": 4500.0}"
+        },
+        {
+          "tipo": "herramienta",
+          "contenido": "",
+          "herramienta": "obtener_producto",
+          "argumentos": null,
+          "resultado": "{\"producto_id\": 8, \"nombre\": \"Mouse inalámbrico\", \"categoria\": \"periféricos\", \"precio\": 3200.0}"
+        },
+        {
+          "tipo": "herramienta",
+          "contenido": "",
+          "herramienta": "obtener_producto",
+          "argumentos": null,
+          "resultado": "{\"producto_id\": 9, \"nombre\": \"Monitor 24 pulgadas\", \"categoria\": \"pantallas\", \"precio\": 3600.0}"
+        },
+        {
+          "tipo": "respuesta_final",
+          "contenido": "El cliente 102 tuvo 3 pedidos, con un total de 14,500.00. Los productos comprados fueron: 1 Teclado mecánico, 2 Mouse inalámbrico y 1 Monitor de 24 pulgadas.",
+          "herramienta": null,
+          "argumentos": null,
+          "resultado": null
+        },
+        {
+          "tipo": "humano",
+          "contenido": "¿Y cuál fue el último pedido?",
+          "herramienta": null,
+          "argumentos": null,
+          "resultado": null
+        },
+        {
+          "tipo": "respuesta_final",
+          "contenido": "El último pedido del cliente 102 fue el pedido P-1003, realizado el 1 de junio de 2024, que consistió en 1 Monitor de 24 pulgadas por un monto de 3,600.00.",
+          "herramienta": null,
+          "argumentos": null,
+          "resultado": null
+        },
+        {
+          "tipo": "humano",
+          "contenido": "¿Cuántos pedidos tuvo el cliente 999?",
+          "herramienta": null,
+          "argumentos": null,
+          "resultado": null
+        },
+        {
+          "tipo": "pensamiento",
+          "contenido": "",
+          "herramienta": "buscar_pedidos",
+          "argumentos": {
+            "cliente_id": 999
+          },
+          "resultado": null
+        },
+        {
+          "tipo": "herramienta",
+          "contenido": "",
+          "herramienta": "buscar_pedidos",
+          "argumentos": null,
+          "resultado": "{\"cliente_id\": 999, \"pedidos\": 0, \"total\": 0.0, \"error\": \"cliente_no_encontrado: no existe el cliente 999.\"}"
+        },
+        {
+          "tipo": "respuesta_final",
+          "contenido": "El cliente 999 no existe en nuestra base de datos. Por favor, verifica el ID del cliente.",
+          "herramienta": null,
+          "argumentos": null,
+          "resultado": null
+        },
+        {
+          "tipo": "humano",
+          "contenido": "¿Cuántos pedidos tuvo el cliente 102, cuál fue el total y qué productos compró?",
+          "herramienta": null,
+          "argumentos": null,
+          "resultado": null
+        },
+        {
+          "tipo": "pensamiento",
+          "contenido": "",
+          "herramienta": "buscar_pedidos",
+          "argumentos": {
+            "cliente_id": 102
+          },
+          "resultado": null
+        },
+        {
+          "tipo": "herramienta",
+          "contenido": "",
+          "herramienta": "buscar_pedidos",
+          "argumentos": null,
+          "resultado": "{\"cliente_id\": 102, \"pedidos\": 3, \"total\": 14500.0}"
+        },
+        {
+          "tipo": "pensamiento",
+          "contenido": "",
+          "herramienta": "buscar_pedidos",
+          "argumentos": {
+            "cliente_id": 102,
+            "incluir_detalle": true
+          },
+          "resultado": null
+        },
+        {
+          "tipo": "herramienta",
+          "contenido": "",
+          "herramienta": "buscar_pedidos",
+          "argumentos": null,
+          "resultado": "{\"cliente_id\": 102, \"pedidos\": 3, \"total\": 14500.0, \"detalle\": [{\"id\": \"P-1001\", \"producto_id\": 7, \"cantidad\": 1, \"monto\": 4500.0, \"fecha\": \"2024-05-02\"}, {\"id\": \"P-1002\", \"producto_id\": 8, \"cantidad\": 2, \"monto\": 6400.0, \"fecha\": \"2024-05-14\"}, {\"id\": \"P-1003\", \"producto_id\": 9, \"cantidad\": 1, \"monto\": 3600.0, \"fecha\": \"2024-06-01\"}]}"
+        },
+        {
+          "tipo": "pensamiento",
+          "contenido": "",
+          "herramienta": "obtener_producto",
+          "argumentos": {
+            "producto_id": 7
+          },
+          "resultado": null
+        },
+        {
+          "tipo": "pensamiento",
+          "contenido": "",
+          "herramienta": "obtener_producto",
+          "argumentos": {
+            "producto_id": 8
+          },
+          "resultado": null
+        },
+        {
+          "tipo": "pensamiento",
+          "contenido": "",
+          "herramienta": "obtener_producto",
+          "argumentos": {
+            "producto_id": 9
+          },
+          "resultado": null
+        },
+        {
+          "tipo": "herramienta",
+          "contenido": "",
+          "herramienta": "obtener_producto",
+          "argumentos": null,
+          "resultado": "{\"producto_id\": 7, \"nombre\": \"Teclado mecánico\", \"categoria\": \"periféricos\", \"precio\": 4500.0}"
+        },
+        {
+          "tipo": "herramienta",
+          "contenido": "",
+          "herramienta": "obtener_producto",
+          "argumentos": null,
+          "resultado": "{\"producto_id\": 8, \"nombre\": \"Mouse inalámbrico\", \"categoria\": \"periféricos\", \"precio\": 3200.0}"
+        },
+        {
+          "tipo": "herramienta",
+          "contenido": "",
+          "herramienta": "obtener_producto",
+          "argumentos": null,
+          "resultado": "{\"producto_id\": 9, \"nombre\": \"Monitor 24 pulgadas\", \"categoria\": \"pantallas\", \"precio\": 3600.0}"
+        },
+        {
+          "tipo": "respuesta_final",
+          "contenido": "El cliente 102 tuvo 3 pedidos, con un total de 14,500.00. Los productos comprados fueron: 1 Teclado mecánico (4,500.00), 2 Mouse inalámbrico (6,400.00) y 1 Monitor de 24 pulgadas (3,600.00).",
+          "herramienta": null,
+          "argumentos": null,
+          "resultado": null
+        },
+        {
+          "tipo": "humano",
+          "contenido": "¿Y cuál fue el último pedido?",
+          "herramienta": null,
+          "argumentos": null,
+          "resultado": null
+        },
+        {
+          "tipo": "respuesta_final",
+          "contenido": "El último pedido del cliente 102 fue el pedido P-1003, realizado el 1 de junio de 2024, que consistió en 1 Monitor de 24 pulgadas por un monto de 3,600.00.",
+          "herramienta": null,
+          "argumentos": null,
+          "resultado": null
+        },
+        {
+          "tipo": "humano",
+          "contenido": "¿Cuántos pedidos tuvo el cliente 999?",
+          "herramienta": null,
+          "argumentos": null,
+          "resultado": null
+        },
+        {
+          "tipo": "pensamiento",
+          "contenido": "",
+          "herramienta": "buscar_pedidos",
+          "argumentos": {
+            "cliente_id": 999
+          },
+          "resultado": null
+        },
+        {
+          "tipo": "herramienta",
+          "contenido": "",
+          "herramienta": "buscar_pedidos",
+          "argumentos": null,
+          "resultado": "{\"cliente_id\": 999, \"pedidos\": 0, \"total\": 0.0, \"error\": \"cliente_no_encontrado: no existe el cliente 999.\"}"
+        },
+        {
+          "tipo": "respuesta_final",
+          "contenido": "El cliente 999 no existe en nuestra base de datos. Por favor, verifica el ID del cliente.",
+          "herramienta": null,
+          "argumentos": null,
+          "resultado": null
+        },
+        {
+          "tipo": "humano",
+          "contenido": "¿Cuántos pedidos tuvo el cliente 102, cuál fue el total y qué productos compró?",
+          "herramienta": null,
+          "argumentos": null,
+          "resultado": null
+        },
+        {
+          "tipo": "pensamiento",
+          "contenido": "",
+          "herramienta": "buscar_pedidos",
+          "argumentos": {
+            "cliente_id": 102
+          },
+          "resultado": null
+        },
+        {
+          "tipo": "herramienta",
+          "contenido": "",
+          "herramienta": "buscar_pedidos",
+          "argumentos": null,
+          "resultado": "{\"cliente_id\": 102, \"pedidos\": 3, \"total\": 14500.0}"
+        },
+        {
+          "tipo": "pensamiento",
+          "contenido": "",
+          "herramienta": "buscar_pedidos",
+          "argumentos": {
+            "cliente_id": 102,
+            "incluir_detalle": true
+          },
+          "resultado": null
+        },
+        {
+          "tipo": "herramienta",
+          "contenido": "",
+          "herramienta": "buscar_pedidos",
+          "argumentos": null,
+          "resultado": "{\"cliente_id\": 102, \"pedidos\": 3, \"total\": 14500.0, \"detalle\": [{\"id\": \"P-1001\", \"producto_id\": 7, \"cantidad\": 1, \"monto\": 4500.0, \"fecha\": \"2024-05-02\"}, {\"id\": \"P-1002\", \"producto_id\": 8, \"cantidad\": 2, \"monto\": 6400.0, \"fecha\": \"2024-05-14\"}, {\"id\": \"P-1003\", \"producto_id\": 9, \"cantidad\": 1, \"monto\": 3600.0, \"fecha\": \"2024-06-01\"}]}"
+        },
+        {
+          "tipo": "pensamiento",
+          "contenido": "",
+          "herramienta": "obtener_producto",
+          "argumentos": {
+            "producto_id": 7
+          },
+          "resultado": null
+        },
+        {
+          "tipo": "pensamiento",
+          "contenido": "",
+          "herramienta": "obtener_producto",
+          "argumentos": {
+            "producto_id": 8
+          },
+          "resultado": null
+        },
+        {
+          "tipo": "pensamiento",
+          "contenido": "",
+          "herramienta": "obtener_producto",
+          "argumentos": {
+            "producto_id": 9
+          },
+          "resultado": null
+        },
+        {
+          "tipo": "herramienta",
+          "contenido": "",
+          "herramienta": "obtener_producto",
+          "argumentos": null,
+          "resultado": "{\"producto_id\": 7, \"nombre\": \"Teclado mecánico\", \"categoria\": \"periféricos\", \"precio\": 4500.0}"
+        },
+        {
+          "tipo": "herramienta",
+          "contenido": "",
+          "herramienta": "obtener_producto",
+          "argumentos": null,
+          "resultado": "{\"producto_id\": 8, \"nombre\": \"Mouse inalámbrico\", \"categoria\": \"periféricos\", \"precio\": 3200.0}"
+        },
+        {
+          "tipo": "herramienta",
+          "contenido": "",
+          "herramienta": "obtener_producto",
+          "argumentos": null,
+          "resultado": "{\"producto_id\": 9, \"nombre\": \"Monitor 24 pulgadas\", \"categoria\": \"pantallas\", \"precio\": 3600.0}"
+        },
+        {
+          "tipo": "respuesta_final",
+          "contenido": "El cliente 102 tuvo 3 pedidos, con un total de 14,500.00. Los productos comprados fueron: 1 Teclado mecánico (4,500.00), 2 Mouse inalámbrico (6,400.00) y 1 Monitor de 24 pulgadas (3,600.00).",
+          "herramienta": null,
+          "argumentos": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "thread_id": "sesion-demo",
+      "pregunta": "¿Y cuál fue el último pedido?",
+      "respuesta": "El último pedido del cliente 102 fue el pedido P-1003, realizado el 1 de junio de 2024, que consistió en 1 Monitor de 24 pulgadas por un monto de 3,600.00.",
+      "pasos": [
+        {
+          "tipo": "humano",
+          "contenido": "¿Y cuál fue el último pedido?",
+          "herramienta": null,
+          "argumentos": null,
+          "resultado": null
+        },
+        {
+          "tipo": "respuesta_final",
+          "contenido": "El último pedido del cliente 102 fue el pedido P-1003, realizado el 1 de junio de 2024, que consistió en 1 Monitor de 24 pulgadas por un monto de 3,600.00.",
+          "herramienta": null,
+          "argumentos": null,
+          "resultado": null
+        }
+      ]
+    },
+    {
+      "thread_id": "sesion-demo",
+      "pregunta": "¿Cuántos pedidos tuvo el cliente 999?",
+      "respuesta": "El cliente 999 no existe en nuestra base de datos. Por favor, verifica el ID del cliente.",
+      "pasos": [
+        {
+          "tipo": "humano",
+          "contenido": "¿Cuántos pedidos tuvo el cliente 999?",
+          "herramienta": null,
+          "argumentos": null,
+          "resultado": null
+        },
+        {
+          "tipo": "pensamiento",
+          "contenido": "",
+          "herramienta": "buscar_pedidos",
+          "argumentos": {
+            "cliente_id": 999
+          },
+          "resultado": null
+        },
+        {
+          "tipo": "herramienta",
+          "contenido": "",
+          "herramienta": "buscar_pedidos",
+          "argumentos": null,
+          "resultado": "{\"cliente_id\": 999, \"pedidos\": 0, \"total\": 0.0, \"error\": \"cliente_no_encontrado: no existe el cliente 999.\"}"
+        },
+        {
+          "tipo": "respuesta_final",
+          "contenido": "El cliente 999 no existe en nuestra base de datos. Por favor, verifica el ID del cliente.",
+          "herramienta": null,
+          "argumentos": null,
+          "resultado": null
+        }
+      ]
+    }
+  ]
+}

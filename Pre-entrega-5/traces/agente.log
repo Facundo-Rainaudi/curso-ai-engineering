@@ -1,0 +1,21 @@
+2026-12-05 19:06:34,292 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-05 19:06:34,299 - INFO - El agente pide herramientas: ['buscar_pedidos']
+2026-12-05 19:06:34,303 - INFO - buscar_pedidos(cliente_id=102, incluir_detalle=False)
+2026-12-05 19:06:35,450 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-05 19:06:35,455 - INFO - El agente pide herramientas: ['buscar_pedidos']
+2026-12-05 19:06:35,457 - INFO - buscar_pedidos(cliente_id=102, incluir_detalle=True)
+2026-12-05 19:06:36,868 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-05 19:06:36,874 - INFO - El agente pide herramientas: ['obtener_producto', 'obtener_producto', 'obtener_producto']
+2026-12-05 19:06:36,876 - INFO - obtener_producto(producto_id=7)
+2026-12-05 19:06:36,877 - INFO - obtener_producto(producto_id=8)
+2026-12-05 19:06:36,877 - INFO - obtener_producto(producto_id=9)
+2026-12-05 19:06:37,984 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-05 19:06:37,987 - INFO - El agente responde sin herramientas.
+2026-12-05 19:06:39,110 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-05 19:06:39,113 - INFO - El agente responde sin herramientas.
+2026-12-05 19:06:39,802 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-05 19:06:39,806 - INFO - El agente pide herramientas: ['buscar_pedidos']
+2026-12-05 19:06:39,809 - INFO - buscar_pedidos(cliente_id=999, incluir_detalle=False)
+2026-12-05 19:06:41,160 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-05 19:06:41,163 - INFO - El agente responde sin herramientas.
+2026-12-05 19:06:41,168 - INFO - Traza guardada en /Users/facu/curso-ai-engineering/Pre-entrega-5/traces/traza_react.json

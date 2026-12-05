@@ -38,6 +38,14 @@ Pipeline de ingesta en Pinecone Serverless sobre documentación de FastAPI en es
 
 [Ver proyecto y documentación](./Pre-entrega-4/README.md)
 
+### Pre-entrega 5 — Agente ReAct con memoria persistente (LangGraph)
+
+Agente autónomo cíclico con LangGraph: herramientas propias, persistencia con SQLite (`AsyncSqliteSaver` + `thread_id`) y traza ReAct.
+
+**Tecnologías:** Python, LangGraph, LangChain, OpenAI, SQLite, asyncio.
+
+[Ver proyecto y documentación](./Pre-entrega-5/README.md)
+
 ## Estructura del repositorio
 
 ```text
@@ -57,6 +65,12 @@ curso-ai-engineering/
 │   ├── setup_index.py
 │   ├── ingest.py
 │   ├── evaluate.py
+│   └── README.md
+├── Pre-entrega-5/
+│   ├── src/
+│   ├── tests/
+│   ├── traces/
+│   ├── main.py
 │   └── README.md
 │
 └── README.md

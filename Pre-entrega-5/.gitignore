@@ -1,0 +1,15 @@
+# Entorno virtual
+.venv/
+
+# Secretos
+.env
+
+# Estado del agente: se regenera, no se commitea
+checkpoints.sqlite
+
+# Python
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store

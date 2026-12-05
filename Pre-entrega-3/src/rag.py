@@ -8,16 +8,16 @@ La cadena LCEL hace todo el flujo:
     retriever (Chroma)
        |
        v
-    contexto formateado
+    contexto numerado
        |
        v
     prompt + LLM + PydanticOutputParser
        |
        v
-    RespuestaLLM
+    RespuestaLLM (respuesta, encontrado, fuentes_usadas)
        |
        v
-    RAGResponse (con fuentes reales)
+    RAGResponse (con fuentes verificadas)
 """
 
 import logging
@@ -51,6 +51,11 @@ Reglas obligatorias:
 5. Sé breve y claro.
 6. El campo "encontrado" debe ser true solo si la respuesta está respaldada
    por el CONTEXTO. Si no podés responder, debe ser false.
+7. En "fuentes_usadas" incluí SOLO los números de los fragmentos cuyo texto
+   respalda directamente tu respuesta. No incluyas fragmentos que recuperaste
+   pero no usaste.
+8. Si no podés responder, devolvé "fuentes_usadas": [].
+9. No inventes números de fragmentos.
 """
 
 # Prompt human: recibe el contexto recuperado y la pregunta.
@@ -69,22 +74,24 @@ PREGUNTA DEL USUARIO:
 
 
 def format_docs(docs) -> str:
-    """Convierte los documentos recuperados en un bloque de texto.
+    """Convierte los documentos recuperados en un bloque de texto numerado.
 
-    Incluimos el archivo y el número de chunk como referencia interna.
-    Si no hay documentos, devolvemos un texto explícito para que el modelo
-    sepa que el contexto está vacío.
+    La numeración empieza en 1 y es la que el LLM debe devolver en
+    "fuentes_usadas". Después validamos esos números contra esta misma lista.
     """
     if not docs:
         return "(No se recuperaron fragmentos.)"
 
     partes = []
 
-    for doc in docs:
+    # enumerate(..., start=1) genera 1, 2, 3... para que el prompt use
+    # números naturales y no índices de programación que empiezan en 0.
+    for numero, doc in enumerate(docs, start=1):
         archivo = doc.metadata.get("source", "desconocido")
         chunk = doc.metadata.get("chunk_index", "?")
         partes.append(
-            f"[Fuente: {archivo} | chunk {chunk}]\n{doc.page_content}"
+            f"[FRAGMENTO {numero}] archivo={archivo} chunk={chunk}\n"
+            f"{doc.page_content}"
         )
 
     return "\n\n".join(partes)
@@ -148,7 +155,7 @@ def build_chain():
     # claves anteriores.
     #
     # Paso 1: toma "question", ejecuta el retriever y agrega "docs".
-    # Paso 2: transforma "docs" en texto y agrega "context".
+    # Paso 2: transforma "docs" en texto numerado y agrega "context".
     # Paso 3: ejecuta prompt | llm | parser y agrega "respuesta".
     chain = (
         RunnablePassthrough.assign(
@@ -165,15 +172,32 @@ def build_chain():
     return chain
 
 
-def _build_sources(docs) -> list[Fuente]:
-    """Construye las fuentes desde los metadatos reales de Chroma.
+def build_sources(
+    docs: list,
+    indices: list[int],
+) -> tuple[list[Fuente], list[int]]:
+    """Construye las fuentes SOLO con los fragmentos citados por el LLM.
 
-    No le pedimos al LLM que invente las fuentes: las tomamos de los
-    documentos que realmente se recuperaron. Así las citas son verificables.
+    Pasos:
+    1. Filtra números fuera de rango (menores a 1 o mayores a len(docs)).
+    2. Elimina duplicados.
+    3. Ordena para que la salida sea estable.
+    4. Resuelve cada número contra la lista real de documentos recuperados.
+
+    Devuelve una tupla:
+    - fuentes válidas, ya convertidas a Fuente.
+    - números inválidos, para poder loguearlos.
+
+    La numeración es 1-based porque así se la mostramos al LLM en el prompt.
+    Por eso el documento del número N está en docs[N - 1].
     """
+    validos = sorted({i for i in indices if 1 <= i <= len(docs)})
+    invalidos = sorted({i for i in indices if i < 1 or i > len(docs)})
+
     fuentes = []
 
-    for doc in docs:
+    for numero in validos:
+        doc = docs[numero - 1]
         fuentes.append(
             Fuente(
                 archivo=doc.metadata.get("source", "desconocido"),
@@ -184,7 +208,7 @@ def _build_sources(docs) -> list[Fuente]:
             )
         )
 
-    return fuentes
+    return fuentes, invalidos
 
 
 async def get_rag_response(query: str) -> RAGResponse:
@@ -194,7 +218,8 @@ async def get_rag_response(query: str) -> RAGResponse:
     1. Valida la consulta.
     2. Ejecuta la cadena LCEL de forma asíncrona.
     3. Si el modelo no encontró la respuesta, devuelve "No lo sé." sin fuentes.
-    4. Si encontró, adjunta las fuentes reales de Chroma.
+    4. Si encontró, valida los números de fragmentos citados y adjunta solo
+       las fuentes que realmente respaldan la respuesta.
     """
     if not query or not query.strip():
         raise ValueError("La consulta no puede estar vacía.")
@@ -226,8 +251,31 @@ async def get_rag_response(query: str) -> RAGResponse:
             fuentes=[],
         )
 
+    fuentes, invalidos = build_sources(docs, respuesta_llm.fuentes_usadas)
+
+    if invalidos:
+        logger.warning(
+            "El LLM citó fragmentos inexistentes y se descartaron: %s",
+            invalidos,
+        )
+
+    # Si el modelo dijo que encontró la respuesta pero no citó ningún
+    # fragmento válido, no tenemos forma de verificar el respaldo.
+    # Somos conservadores: devolvemos "No lo sé." en lugar de una respuesta
+    # sin fuentes comprobables.
+    if not fuentes:
+        logger.warning(
+            "El LLM marcó encontrado=True pero no citó fuentes válidas. "
+            "Se devuelve una respuesta segura."
+        )
+        return RAGResponse(
+            respuesta="No lo sé.",
+            encontrado=False,
+            fuentes=[],
+        )
+
     return RAGResponse(
         respuesta=respuesta_llm.respuesta,
         encontrado=True,
-        fuentes=_build_sources(docs),
+        fuentes=fuentes,
     )

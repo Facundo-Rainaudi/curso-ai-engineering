@@ -1,22 +1,23 @@
 """Modelos Pydantic del sistema RAG.
 
-Usamos dos modelos de salida con responsabilidades distintas:
+Usamos tres modelos con responsabilidades distintas:
 
-1. RespuestaLLM: es lo que el modelo de lenguaje debe devolver y lo que
-   parsea PydanticOutputParser. Solo incluye texto y un booleano.
-2. RAGResponse: es la respuesta final que recibe el usuario. Agrega las
-   fuentes, que se construyen desde los metadatos REALES de Chroma.
+1. RespuestaBase: campos comunes de toda respuesta (texto y booleano).
+2. RespuestaLLM: lo que el modelo de lenguaje debe devolver y lo que parsea
+   PydanticOutputParser. Incluye los números de los fragmentos que usó.
+3. RAGResponse: la respuesta final que recibe el usuario. Agrega las fuentes
+   resueltas desde los metadatos REALES de Chroma.
 
-¿Por qué separarlos? Porque las fuentes no las debe inventar el LLM.
-Si le pidiéramos las fuentes en el JSON, podría alucinar un archivo que no
-existe. En cambio, nosotros sabemos exactamente qué fragmentos se recuperaron.
+¿Por qué separar RespuestaLLM de RAGResponse? Porque el LLM no debe inventar
+archivos ni rutas. Solo devuelve números de fragmentos; nuestro código valida
+esos números y construye las fuentes con los metadatos de Chroma.
 """
 
 from pydantic import BaseModel, Field
 
 
-class RespuestaLLM(BaseModel):
-    """Formato exacto que se le pide al modelo de lenguaje."""
+class RespuestaBase(BaseModel):
+    """Campos comunes a la respuesta del LLM y a la respuesta final."""
 
     respuesta: str = Field(
         description=(
@@ -34,6 +35,22 @@ class RespuestaLLM(BaseModel):
     )
 
 
+class RespuestaLLM(RespuestaBase):
+    """Formato exacto que se le pide al modelo de lenguaje.
+
+    Además del texto, el LLM devuelve los números de los fragmentos que
+    respaldan su respuesta. Esos números se validan después en rag.py.
+    """
+
+    fuentes_usadas: list[int] = Field(
+        default_factory=list,
+        description=(
+            "Números (1-based) de los fragmentos del contexto que respaldan "
+            "directamente la respuesta. Vacío si no se encontró información."
+        ),
+    )
+
+
 class Fuente(BaseModel):
     """Referencia a un fragmento real recuperado de la base vectorial."""
 
@@ -42,15 +59,15 @@ class Fuente(BaseModel):
     chunk_index: int = Field(description="Índice del chunk dentro del corpus.")
 
 
-class RAGResponse(RespuestaLLM):
-    """Respuesta final: hereda respuesta/encontrado y agrega las fuentes.
+class RAGResponse(RespuestaBase):
+    """Respuesta final: texto, booleano y fuentes verificables.
 
-    Al heredar de RespuestaLLM reutilizamos los dos campos ya definidos.
-    Agregar 'fuentes' acá no obliga al LLM a generarlas: las completa nuestro
-    código después de leer los metadatos de Chroma.
+    No hereda de RespuestaLLM para no exponer los números internos de los
+    fragmentos. El usuario recibe las fuentes ya resueltas (archivo, extracto
+    y chunk), no los índices que devolvió el modelo.
     """
 
     fuentes: list[Fuente] = Field(
         default_factory=list,
-        description="Fragmentos de la base vectorial usados como contexto.",
+        description="Fragmentos de la base vectorial que respaldan la respuesta.",
     )

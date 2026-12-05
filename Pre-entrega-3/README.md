@@ -15,7 +15,7 @@ inventa información.
 | **Chunking e ingesta (25%)** | `src/ingest.py`: carga de `data/`, `RecursiveCharacterTextSplitter.from_tiktoken_encoder` con `chunk_size=500` tokens y `chunk_overlap=50`, metadatos por fragmento y persistencia en Chroma. |
 | **Arquitectura asíncrona y recuperación (35%)** | `src/rag.py`: retriever de Chroma con `top_k=4`, cadena LCEL con retriever + formateo + LLM + parser, y `get_rag_response` con `await chain.ainvoke(...)`. |
 | **Validación Pydantic (20%)** | `src/schemas.py`: `RespuestaLLM` parseada con `PydanticOutputParser`, `Fuente` y `RAGResponse` final con texto + referencias. |
-| **Robustez y pruebas (20%)** | `test_rag.py`: pregunta respondible, pregunta trampa con `assert`, prueba de persistencia y manejo de `OutputParserException`. `.env` excluido por `.gitignore`. |
+| **Robustez y pruebas (20%)** | `test_rag.py`: pregunta respondible, pregunta trampa con `assert`, validación de fuentes citadas, detección de cambios por hash, `--check` y manejo de `OutputParserException`. `.env` excluido por `.gitignore`. |
 
 ## Arquitectura
 
@@ -26,17 +26,18 @@ data/*.md
 [src/ingest.py]
    ├─ leer archivos → Document(page_content, metadata={"source": ...})
    ├─ RecursiveCharacterTextSplitter (500 tokens / 50 overlap)
-   ├─ verificar si Chroma ya tiene documentos
+   ├─ comparar SHA-256 con ingest_manifest.json
    └─ Chroma.from_documents(...) → ./vectorstore
                                         │
 consulta del usuario ───────────────────┘
    │
    ▼
 [src/rag.py: get_rag_response]
-   ├─ retriever.ainvoke(query)          → top 4 chunks
-   ├─ format_docs(docs)                 → contexto delimitado
-   ├─ prompt | llm | parser             → RespuestaLLM
-   └─ RAGResponse(respuesta, encontrado, fuentes)
+   ├─ retriever.ainvoke(query)          → top 4 chunks numerados
+   ├─ format_docs(docs)                 → contexto con [FRAGMENTO N]
+   ├─ prompt | llm | parser             → RespuestaLLM + fuentes_usadas
+   ├─ build_sources(docs, índices)      → valida números citados
+   └─ RAGResponse(respuesta, encontrado, fuentes verificadas)
 ```
 
 ## Estructura del proyecto
@@ -128,20 +129,33 @@ python -m src.ingest
 El script:
 
 1. Lee los archivos `.md` y `.txt` de `data/`.
-2. Los divide en fragmentos de hasta 500 tokens con 50 de overlap.
-3. Verifica si la colección de Chroma ya tiene documentos.
-4. Si está vacía, calcula los embeddings y persiste todo en `./vectorstore`.
+2. Calcula un hash SHA-256 de cada documento.
+3. Compara ese hash con `vectorstore/ingest_manifest.json`.
+4. Si nada cambió, no vuelve a calcular embeddings.
+5. Si cambió un documento, se agregó uno nuevo o cambió la configuración
+   de chunking/embeddings, reconstruye la colección.
+
+Para verificar si hace falta reindexar **sin gastar embeddings**:
+
+```bash
+python -m src.ingest --check
+```
+
+Salidas posibles:
+
+```text
+La base está actualizada. Fragmentos: 12
+```
+
+```text
+Hace falta reindexar: cambiaron los documentos
+Cambios detectados: 0 agregados, 1 modificados, 0 eliminados.
+```
 
 Para forzar la reconstrucción de la base:
 
 ```bash
 python -m src.ingest --reindex
-```
-
-La segunda ejecución sin `--reindex` debe mostrar:
-
-```text
-La colección 'curso_ai_docs' ya contiene 12 fragmentos. Se omite la ingesta...
 ```
 
 ## Ejecución
@@ -166,20 +180,37 @@ python test_rag.py
 
 El script usa `assert` de Python, sin dependencias extra. Verifica:
 
-1. **Pregunta respondible:** `encontrado=True`, mención de 30 días y fuente
+1. **Validación de fuentes:** números inválidos (`0`, `99`) y repetidos se
+   descartan.
+2. **Detección de cambios:** modificar o agregar un archivo cambia el
+   manifiesto.
+3. **Pregunta respondible:** `encontrado=True`, mención de 30 días y fuente
    `03_reembolsos.md`.
-2. **Pregunta trampa:** `encontrado=False`, respuesta negativa y ausencia de
+4. **Pregunta trampa:** `encontrado=False`, respuesta negativa y ausencia de
    motores de base de datos inventados.
-3. **Persistencia:** la segunda ingesta no duplica fragmentos.
+5. **Persistencia:** la segunda ingesta no duplica fragmentos y el manifiesto
+   existe.
 
 Resultado obtenido en la entrega:
 
 ```text
+[PRUEBA UNITARIA] Validación de fuentes
+Fuentes válidas: [('a.md', 10), ('b.md', 11)]
+Números inválidos: [0, 99]
+
+[PRUEBA UNITARIA] Detección de cambios en documentos
+Hash inicial: a2783ba1a378
+Hash modificado: 26259926d786
+
+[PRUEBA UNITARIA] Motivos de reindexación
+Motivos verificados correctamente.
+
 [PRUEBA 1] Pregunta respondible
 Pregunta: ¿Hasta cuándo puedo solicitar un reembolso total?
-Respuesta: Hasta **30 días corridos** desde la aprobación.
+Respuesta: Puedes solicitar un reembolso total hasta **30 días corridos** desde la aprobación del pago.
 Encontrado: True
-Fuentes: ['03_reembolsos.md', '03_reembolsos.md', '03_reembolsos.md', '04_limites_y_errores.md']
+Fuentes: ['03_reembolsos.md']
+Chunks citados: [6]
 
 [PRUEBA 2] Pregunta trampa
 Pregunta: ¿Qué motor de base de datos usa PagoNube internamente?
@@ -190,6 +221,7 @@ Fuentes: []
 [PRUEBA 3] Persistencia
 Fragmentos antes: 12
 Fragmentos después: 12
+Manifiesto existe: True
 
 ✅ Todas las pruebas pasaron.
 ```
@@ -218,11 +250,30 @@ búsqueda por similitud sería aleatoria.
 Se usa `text-embedding-3-small` de OpenAI, que se factura con la misma
 `OPENAI_API_KEY` y tiene un costo muy bajo para este volumen.
 
-### Persistencia verificada
+### Persistencia verificada con manifiesto
 
-`src/ingest.py` usa `chromadb.PersistentClient(path="./vectorstore")` y consulta
-`collection.count()` antes de indexar. Si ya hay documentos, no vuelve a
-calcular embeddings. Esto evita duplicados y ahorra tiempo y costo.
+`src/ingest.py` usa `chromadb.PersistentClient(path="./vectorstore")` y guarda
+`vectorstore/ingest_manifest.json` con:
+
+- El hash SHA-256 de cada documento.
+- El tamaño de cada archivo.
+- La configuración de ingesta (modelo de embeddings, chunk size, overlap y
+  nombre de la colección).
+- Un hash global del corpus.
+
+Antes de indexar, compara el manifiesto actual contra el guardado. Si los
+documentos o la configuración cambiaron, reindexa automáticamente. Si todo
+coincide, omite la ingesta y no vuelve a gastar embeddings.
+
+Se usa SHA-256 y no `mtime` porque el hash detecta cambios reales de contenido:
+tocar un archivo sin modificarlo no dispara una reindexación innecesaria, y
+restaurar un archivo viejo sí se detecta.
+
+El flag `--check` permite mostrar esta verificación sin calcular embeddings:
+
+```bash
+python -m src.ingest --check
+```
 
 ### Recuperación con `top_k=4`
 
@@ -238,12 +289,38 @@ El prompt de sistema obliga al modelo a:
 - Responder exactamente `No lo sé.` si la respuesta no está.
 - No inventar datos, endpoints, plazos ni fuentes.
 - Marcar `encontrado=False` cuando no puede responder.
+- Devolver en `fuentes_usadas` solo los números de los fragmentos usados.
 
-### Dos modelos Pydantic
+### Fuentes verificadas, no todos los fragmentos recuperados
 
-- `RespuestaLLM` es lo que parsea `PydanticOutputParser`: `respuesta` y
-  `encontrado`.
-- `RAGResponse` hereda de `RespuestaLLM` y agrega `fuentes`.
+El contexto se presenta numerado:
+
+```text
+[FRAGMENTO 1] archivo=03_reembolsos.md chunk=6
+...
+[FRAGMENTO 2] archivo=04_limites_y_errores.md chunk=10
+...
+```
+
+El LLM debe devolver en `fuentes_usadas` **solo los números de los fragmentos
+que respaldan directamente su respuesta**. Después, `build_sources()`:
+
+1. Descarta números fuera de rango.
+2. Elimina duplicados.
+3. Ordena los válidos.
+4. Construye `Fuente` usando los metadatos reales de Chroma.
+
+Si el modelo marca `encontrado=True` pero no cita ninguna fuente válida, el
+sistema devuelve `No lo sé.` en lugar de una respuesta sin respaldo
+verificable. Esto evita mostrar como fuente fragmentos que se recuperaron pero
+que el modelo no usó.
+
+### Modelos Pydantic
+
+- `RespuestaBase`: campos comunes (`respuesta`, `encontrado`).
+- `RespuestaLLM`: lo que parsea `PydanticOutputParser`; agrega
+  `fuentes_usadas: list[int]`.
+- `RAGResponse`: respuesta final con `fuentes: list[Fuente]`.
 - Las fuentes se construyen desde los metadatos reales de Chroma (`source`,
   `chunk_index`), no desde lo que diga el LLM. Así las citas son verificables y
   no se pueden alucinar.
@@ -291,6 +368,8 @@ recuperación y la llamada al LLM no bloquean el event loop.
 - Búsqueda híbrida (embeddings + BM25).
 - Streaming de la respuesta final.
 - Evaluación automática con un conjunto de preguntas y respuestas esperadas.
+- Un segundo LLM "juez" que verifique si cada fragmento citado implica
+  realmente la respuesta (validación semántica, no solo de rango).
 
 ## Autor
 

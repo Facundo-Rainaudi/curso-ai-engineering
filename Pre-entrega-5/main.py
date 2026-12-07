@@ -20,6 +20,7 @@ from typing import TYPE_CHECKING
 from langchain_core.messages import HumanMessage
 
 from src.config import (
+    CHECKPOINT_PATH,
     LLM_MODEL,
     RECURSION_LIMIT,
     TRACES_DIR,
@@ -82,6 +83,12 @@ async def ejecutar_turno(
 async def main() -> None:
     """Corre la sesión completa y guarda la traza."""
     configurar_logging()
+
+    # Limpiar el archivo de checkpoints antes de generar la traza: así cada
+    # corrida parte de un estado limpio y la traza es reproducible, sin
+    # mezclar el historial de ejecuciones anteriores.
+    if CHECKPOINT_PATH.exists():
+        CHECKPOINT_PATH.unlink()
 
     turnos = []
 

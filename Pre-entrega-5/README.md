@@ -4,9 +4,10 @@ Agente autónomo construido con **LangGraph** que sigue el patrón **ReAct**
 (Reason + Act): piensa, decide por sí mismo si necesita una herramienta, la
 ejecuta, evalúa el resultado y vuelve a pensar hasta poder responder.
 
-La memoria es **persistente**: cada paso se guarda en SQLite
-(`AsyncSqliteSaver`) asociado a un `thread_id`, así el agente recuerda
-interacciones previas dentro de una misma sesión.
+La memoria es **persistente**: cada paso se guarda en SQLite usando
+**`AsyncSqliteSaver`** (la variante asíncrona de `SqliteSaver`), asociado a
+un `thread_id`, así el agente recuerda interacciones previas dentro de una
+misma sesión.
 
 ## Arquitectura
 

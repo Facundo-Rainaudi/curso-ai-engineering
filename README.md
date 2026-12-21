@@ -46,6 +46,14 @@ Agente autónomo cíclico con LangGraph: herramientas propias, persistencia con 
 
 [Ver proyecto y documentación](./Pre-entrega-5/README.md)
 
+### Pre-entrega 6 — Orquestador multi-agente especializado (LangGraph)
+
+Sistema jerárquico con supervisor y agentes especializados: investigador con búsqueda documental en ChromaDB, analista con herramientas de cómputo y síntesis final. Incluye routing estructurado, estado tipado y protección anti-bucles.
+
+**Tecnologías:** Python, LangGraph, LangChain, ChromaDB, OpenAI, asyncio.
+
+[Ver proyecto y documentación](./Pre-entrega-6/README.md)
+
 ## Estructura del repositorio
 
 ```text
@@ -70,6 +78,16 @@ curso-ai-engineering/
 │   ├── src/
 │   ├── tests/
 │   ├── traces/
+│   ├── main.py
+│   └── README.md
+├── Pre-entrega-6/
+│   ├── agents/
+│   ├── tools/
+│   ├── tests/
+│   ├── data/
+│   ├── traces/
+│   ├── docs/
+│   ├── demo.ipynb
 │   ├── main.py
 │   └── README.md
 │

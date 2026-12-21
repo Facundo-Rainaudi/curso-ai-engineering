@@ -1,0 +1,15 @@
+{
+  "pregunta": "¿Cuál es el plazo máximo para solicitar un reembolso total y cuántos días menos tiene el reembolso parcial?",
+  "registro_pasos": [
+    "supervisor -> investigador (No hay hallazgos de investigación, por lo que es necesario que el investigador busque información en la documentación técnica.)",
+    "investigador aportó hallazgos",
+    "supervisor -> analista (Hay hallazgos de investigación, pero no se ha realizado ningún análisis de los datos.)",
+    "analista procesó los datos",
+    "supervisor -> sintesis (Hay hallazgos de investigación y análisis completado, por lo que se puede redactar la respuesta final.)",
+    "sintesis produjo la respuesta final"
+  ],
+  "hallazgos_investigacion": "- **Plazo máximo para solicitar un reembolso total**: 30 días corridos desde la aprobación del pago.\n- **Plazo para solicitar un reembolso parcial**: 15 días corridos desde la aprobación del pago.\n- **Diferencia de días entre reembolso total y parcial**: 15 días menos para el reembolso parcial.\n\n[Fuente: 03_reembolsos.md]",
+  "resultado_analisis": "El plazo máximo para solicitar un reembolso total es de 30 días, y el reembolso parcial tiene 15 días menos, lo que da una diferencia de 15 días.",
+  "respuesta_final": "El plazo máximo para solicitar un reembolso total es de 30 días corridos, y el reembolso parcial tiene 15 días menos.",
+  "tarea_completada": true
+}
